@@ -19,8 +19,10 @@ Ce jeu propose à l'utilisateur d'écrire des phrases en y intégrant un maximum
 ### Étapes
 
 1. **Cloner ou télécharger le projet**
+
 ```bash
-   cd groq-tcloy
+git clone <url-du-repo>
+cd groq-tcloy
 ```
 
 2. **Installer les dépendances**
@@ -70,15 +72,16 @@ Modèles disponibles :
 ## 📁 Structure du projet
 ```
 groq-tcloy/
-├── .env                 # Clé API (à créer)
-├── .gitignore          
-├── package.json        
-├── README.md           
+├── .env                  # Clé API (à créer)
+├── .gitignore
+├── package.json
+├── README.md
 └── src/
-    ├── index.js        # Point d'entrée
-    ├── config.js       # Configuration (mots-clés, modèles)
-    ├── groqClient.js   # Client API Groq
-    └── game.js         # Logique du jeu
+    ├── index.js          # Point d'entrée
+    ├── config.js         # Configuration (mots-clés, modèles)
+    ├── groqClient.js     # Client API Groq
+    ├── game.js           # Logique du jeu
+    └── readline-helper.js # Utilitaire pour les interactions utilisateur
 ```
 
 ## 🎨 Personnalisation
@@ -100,7 +103,7 @@ export const MAX_TOKENS = 1000;  // Longueur max de réponse
 
 - `groq-sdk` - SDK officiel Groq
 - `dotenv` - Gestion des variables d'environnement
-- `readline-sync` - Interaction utilisateur en ligne de commande
+- `node:readline` - Module natif Node.js pour les interactions utilisateur (aucune dépendance externe requise)
 
 ## 📝 Licence
 
