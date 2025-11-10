@@ -1,0 +1,22 @@
+{
+  "name": "groq-tcloy",
+  "version": "1.0.0",
+  "description": "Jeu de mots-clés avec Groq AI",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "groq",
+    "ai",
+    "game"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^0.8.0"
+  }
+}
